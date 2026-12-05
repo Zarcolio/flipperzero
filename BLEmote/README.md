@@ -50,11 +50,3 @@ A shortcut reuses an open connection. IR shortcuts made before 3.8 ask for confi
 ## Status and log
 
 The top display shows the current action, progress and errors. Tap **Log ▸** for the full log.
-
-## Build
-
-```bash
-KEYSTORE=/path/to/keystore.jks ./build.sh   # password is prompted, or set KEYSTORE_PASS
-```
-
-Needs `aapt`, `dalvik-exchange`, `zipalign`, `apksigner`, `android-sdk-platform-23`, a JDK and `python3`. Optional: `KEY_ALIAS` (default `flipkbd`), `ANDROID_JAR`. A missing keystore is generated; updates must be signed with the same key. Keystores are git-ignored.
